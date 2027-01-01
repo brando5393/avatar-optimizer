@@ -56,7 +56,7 @@ export class ProcessingStack extends Stack {
     const generateUploadUrlFn = new NodejsFunction(this, "GenerateUploadUrlHandler", {
       entry: path.join(BACKEND_HANDLERS_DIR, "generate-upload-url.ts"),
       handler: "handler",
-      runtime: lambda.Runtime.NODEJS_22_X,
+      runtime: lambda.Runtime.NODEJS_24_X,
       architecture: lambda.Architecture.ARM_64,
       timeout: Duration.seconds(15),
       memorySize: 256,
@@ -86,7 +86,7 @@ export class ProcessingStack extends Stack {
     const processUploadFn = new NodejsFunction(this, "ProcessUploadHandler", {
       entry: path.join(BACKEND_HANDLERS_DIR, "process-upload.ts"),
       handler: "handler",
-      runtime: lambda.Runtime.NODEJS_22_X,
+      runtime: lambda.Runtime.NODEJS_24_X,
       architecture: lambda.Architecture.ARM_64,
       timeout: Duration.seconds(90),
       memorySize: 1536,
@@ -119,7 +119,7 @@ export class ProcessingStack extends Stack {
     const getSessionFn = new NodejsFunction(this, "GetSessionHandler", {
       entry: path.join(BACKEND_HANDLERS_DIR, "get-session.ts"),
       handler: "handler",
-      runtime: lambda.Runtime.NODEJS_22_X,
+      runtime: lambda.Runtime.NODEJS_24_X,
       architecture: lambda.Architecture.ARM_64,
       timeout: Duration.seconds(15),
       memorySize: 256,

@@ -52,7 +52,7 @@ export class ContactStack extends Stack {
     const contactFn = new NodejsFunction(this, "ContactFormHandler", {
       entry: path.join(__dirname, "..", "..", "backend", "src", "handlers", "contact-form.ts"),
       handler: "handler",
-      runtime: lambda.Runtime.NODEJS_22_X,
+      runtime: lambda.Runtime.NODEJS_24_X,
       architecture: lambda.Architecture.ARM_64,
       timeout: Duration.seconds(10),
       memorySize: 256,

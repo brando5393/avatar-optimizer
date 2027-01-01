@@ -22,7 +22,7 @@
   "devDependencies": {
     "@img/sharp-wasm32": "^0.35.4",
     "@types/aws-lambda": "^8.10.147",
-    "@types/node": "^22.10.0",
+    "@types/node": "^24.0.0",
     "typescript": "^5.7.3",
     "vitest": "^3.2.6"
   }
