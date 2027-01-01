@@ -1,5 +1,8 @@
 # Pic Perfecto
 
+> Parked since 2027-01-01: the unused AWS resources were removed. See
+> [docs/parked.md](docs/parked.md) for what changed and how to bring it back.
+
 Upload one or more photos, get them optimized for the sizes and crops used by
 Facebook, Discord, Xbox, Snapchat and friends, run through a set of filters
 (black & white, sepia/CPA tones, etc.), and download the results — no account
